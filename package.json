@@ -1,6 +1,6 @@
 {
   "name": "xroute",
-  "version": "16.2.2",
+  "version": "16.3.0",
   "description": "Mobx state based router",
   "files": [
     "x/*"

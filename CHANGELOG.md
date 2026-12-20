@@ -1,5 +1,12 @@
 # Changelog
 
+## 16.3.0
+
+- `mobx` peer dependency now accepts mobx 6 or 7 (`^6 || ^7`)
+  - xroute only uses `makeAutoObservable` and `reaction`, which are unchanged in mobx 7, so nothing changes for mobx 6 users
+  - Built and checked against mobx 7 (dev dependency), and verified against mobx 6
+- Stories: removed `trace()` calls, which mobx 7 removed
+
 ## 13 -> 15.0.0
 
 - Added feature: `useOptimizedObservability` option to router
