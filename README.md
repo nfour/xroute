@@ -21,7 +21,7 @@ Mobx powered `History` router, with types.
 
 ## Usage
 
-- [x] Requires >= Mobx@6
+- [x] Requires Mobx@6 or Mobx@7
 
 > See the [stories for usage examples](./stories/mobx.stories.tsx)
 

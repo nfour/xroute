@@ -1,6 +1,5 @@
 import { css } from '@emotion/react'
 import { createMemoryHistory } from 'history'
-import { trace } from 'mobx'
 import { observer } from 'mobx-react-lite'
 import * as React from 'react'
 import { XRoute } from '../XRoute'
@@ -227,8 +226,6 @@ const Render_root_search_deep_deeper = observer<{
 const Render_root_search_deep_deeper_deeperValue = observer<{
   router: IRouter
 }>(({ router }) => {
-  trace()
-
   return (
     <>
       <NodeDisplay
@@ -253,8 +250,6 @@ const Render_root_search_deep_deeper_deeperValue = observer<{
 const Render_root_search_deep_deeper_deeperValue_noUpdate = observer<{
   router: IRouter
 }>(({ router }) => {
-  trace()
-
   return (
     <>
       <NodeDisplay
